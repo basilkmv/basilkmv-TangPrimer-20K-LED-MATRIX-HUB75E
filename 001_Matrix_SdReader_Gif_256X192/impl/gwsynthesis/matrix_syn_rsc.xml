@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="78" Alu="20" Lut="124" T_Register="3966(78)" T_Alu="194(20)" T_Lut="4323(124)" T_Bsram="8(0)" T_Ssram="204(0)">
+ <SubModule name="matrix_drv_inst_0" Register="48" Lut="242" T_Register="66(48)" T_Lut="282(242)">
+  <SubModule name="matrix_oe_inst" Register="18" Lut="40" T_Register="18(18)" T_Lut="40(40)"/>
+ </SubModule>
+ <SubModule name="matrix_drv_inst_1" Register="46" Lut="240" T_Register="62(46)" T_Lut="278(240)">
+  <SubModule name="matrix_oe_inst" Register="16" Lut="38" T_Register="16(16)" T_Lut="38(38)"/>
+ </SubModule>
+ <SubModule name="matrix_drv_inst_2" Register="49" Lut="504" T_Register="67(49)" T_Lut="545(504)">
+  <SubModule name="matrix_oe_inst" Register="18" Lut="41" T_Register="18(18)" T_Lut="41(41)"/>
+ </SubModule>
+ <SubModule name="sd_frame_writer_inst" Register="89" Lut="43" T_Register="362(89)" T_Alu="24(0)" T_Lut="533(43)">
+  <SubModule name="u_sd_reader" Register="136" Lut="304" T_Register="273(136)" T_Alu="24(0)" T_Lut="490(304)">
+   <SubModule name="u_sdcmd_ctrl" Register="137" Alu="24" Lut="186" T_Register="137(137)" T_Alu="24(24)" T_Lut="186(186)"/>
+  </SubModule>
+ </SubModule>
+ <SubModule name="mem_controller_instant" Register="235" Lut="720" Ssram="192" T_Register="3303(235)" T_Alu="125(0)" T_Lut="2551(720)" T_Bsram="8(0)" T_Ssram="204(192)">
+  <SubModule name="u_ddr3" Register="3068" Alu="125" Lut="1831" Bsram="8" Ssram="12" T_Register="3068(3068)" T_Alu="125(125)" T_Lut="1831(1831)" T_Bsram="8(8)" T_Ssram="12(12)"/>
+ </SubModule>
+ <SubModule name="led0_blink_inst" Register="28" Alu="25" Lut="10" T_Register="28(28)" T_Alu="25(25)" T_Lut="10(10)"/>
+ <SubModule name="pll"/>
+</Module>

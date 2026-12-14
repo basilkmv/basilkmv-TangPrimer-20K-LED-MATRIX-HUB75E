@@ -1,0 +1,73 @@
+{
+ "Device" : "GW2A-18C",
+ "Files" : [
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/ddr3_memory_interface/ddr3_memory_interface.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gowin_rpll/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/led_drv/led_blink.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_drv.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_oe.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_drv.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_oe.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_drv.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_oe.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/mem_controller/mem_controller.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sd_frame_writer.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sd_reader.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sdcmd_ctrl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/impl/temp/rtl_parser.result",
+ "Top" : "top",
+ "VerilogStd" : "sysv",
+ "VhdlStd" : "vhdl_93"
+}

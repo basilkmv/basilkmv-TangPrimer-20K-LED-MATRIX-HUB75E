@@ -1,0 +1,27 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2A-18C" pn="GW2A-LV18PG256C8/I7">gw2a18c-011</Device>
+    <FileList>
+        <File path="src/ddr3_memory_interface/ddr3_memory_interface.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_rpll/gowin_rpll.v" type="file.verilog" enable="1"/>
+        <File path="src/gray_scale/rgb565_to_rgb.v" type="file.verilog" enable="1"/>
+        <File path="src/led_drv/led_blink.v" type="file.verilog" enable="1"/>
+        <File path="src/matrix_drv/matrix_dp3364s_drv.sv" type="file.verilog" enable="1"/>
+        <File path="src/matrix_drv/matrix_dp3364s_oe.sv" type="file.verilog" enable="1"/>
+        <File path="src/matrix_drv/matrix_fm6353_drv.sv" type="file.verilog" enable="1"/>
+        <File path="src/matrix_drv/matrix_fm6353_oe.sv" type="file.verilog" enable="1"/>
+        <File path="src/matrix_drv/matrix_icnd1065_drv.sv" type="file.verilog" enable="1"/>
+        <File path="src/matrix_drv/matrix_icnd1065_oe.sv" type="file.verilog" enable="1"/>
+        <File path="src/mem_controller/mem_controller.sv" type="file.verilog" enable="1"/>
+        <File path="src/sd_reader/sd_frame_writer.v" type="file.verilog" enable="1"/>
+        <File path="src/sd_reader/sd_reader.v" type="file.verilog" enable="1"/>
+        <File path="src/sd_reader/sdcmd_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/top.v" type="file.verilog" enable="1"/>
+        <File path="src/matrix.cst" type="file.cst" enable="1"/>
+        <File path="src/matrix.sdc" type="file.sdc" enable="1"/>
+        <File path="src/matrix.rao" type="file.gao" enable="0"/>
+    </FileList>
+</Project>

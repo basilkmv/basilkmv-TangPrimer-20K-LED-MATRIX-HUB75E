@@ -1,0 +1,186 @@
+[
+ {
+  "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 266,
+    "InstName" : "matrix_drv_inst_0",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_drv.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "matrix_icnd1065_drv",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_drv.sv",
+      "InstLine" : 323,
+      "InstName" : "rgb565_to_rgb_inst0",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "rgb565_to_rgb"
+     },
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_drv.sv",
+      "InstLine" : 331,
+      "InstName" : "rgb565_to_rgb_inst1",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "rgb565_to_rgb"
+     },
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_drv.sv",
+      "InstLine" : 374,
+      "InstName" : "matrix_oe_inst",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_icnd1065_oe.sv",
+      "ModuleLine" : 1,
+      "ModuleName" : "matrix_icnd1065_oe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 290,
+    "InstName" : "matrix_drv_inst_1",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_drv.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "matrix_fm6353_drv",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_drv.sv",
+      "InstLine" : 313,
+      "InstName" : "rgb565_to_rgb_inst0",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "rgb565_to_rgb"
+     },
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_drv.sv",
+      "InstLine" : 320,
+      "InstName" : "rgb565_to_rgb_inst1",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "rgb565_to_rgb"
+     },
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_drv.sv",
+      "InstLine" : 360,
+      "InstName" : "matrix_oe_inst",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_fm6353_oe.sv",
+      "ModuleLine" : 1,
+      "ModuleName" : "matrix_fm6353_oe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 314,
+    "InstName" : "matrix_drv_inst_2",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_drv.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "matrix_dp3364s_drv",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_drv.sv",
+      "InstLine" : 319,
+      "InstName" : "rgb565_to_rgb_inst0",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "rgb565_to_rgb"
+     },
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_drv.sv",
+      "InstLine" : 326,
+      "InstName" : "rgb565_to_rgb_inst1",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gray_scale/rgb565_to_rgb.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "rgb565_to_rgb"
+     },
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_drv.sv",
+      "InstLine" : 367,
+      "InstName" : "matrix_oe_inst",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/matrix_drv/matrix_dp3364s_oe.sv",
+      "ModuleLine" : 1,
+      "ModuleName" : "matrix_dp3364s_oe"
+     }
+    ]
+   },
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 350,
+    "InstName" : "sd_frame_writer_inst",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sd_frame_writer.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "sd_frame_writer",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sd_frame_writer.v",
+      "InstLine" : 49,
+      "InstName" : "u_sd_reader",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sd_reader.v",
+      "ModuleLine" : 2,
+      "ModuleName" : "sd_reader",
+      "SubInsts" : [
+       {
+        "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sd_reader.v",
+        "InstLine" : 86,
+        "InstName" : "u_sdcmd_ctrl",
+        "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/sd_reader/sdcmd_ctrl.v",
+        "ModuleLine" : 10,
+        "ModuleName" : "sdcmd_ctrl"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 379,
+    "InstName" : "mem_controller_instant",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/mem_controller/mem_controller.sv",
+    "ModuleLine" : 1,
+    "ModuleName" : "mem_controller",
+    "SubInsts" : [
+     {
+      "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/mem_controller/mem_controller.sv",
+      "InstLine" : 294,
+      "InstName" : "u_ddr3",
+      "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/ddr3_memory_interface/ddr3_memory_interface.v",
+      "ModuleLine" : 16817,
+      "ModuleName" : "DDR3_Memory_Interface_Top",
+      "SubInsts" : [
+       {
+        "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/ddr3_memory_interface/ddr3_memory_interface.v",
+        "InstLine" : 16900,
+        "InstName" : "gw3_top",
+        "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/ddr3_memory_interface/ddr3_memory_interface.v",
+        "ModuleLine" : 11,
+        "ModuleName" : "~GW_DDR3_PHY_MC.DDR3_Memory_Interface_Top"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 426,
+    "InstName" : "led0_blink_inst",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/led_drv/led_blink.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "led_blink"
+   },
+   {
+    "InstFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/top.v",
+    "InstLine" : 434,
+    "InstName" : "pll",
+    "ModuleFile" : "F:/Gowin/Prj_Gowin_Primer_20/021_Matrix_FM6353_DP3364S_ICND1065_GIF/001_Matrix_SdReader_Gif_256X192/src/gowin_rpll/gowin_rpll.v",
+    "ModuleLine" : 11,
+    "ModuleName" : "Gowin_rPLL"
+   }
+  ]
+ }
+]
